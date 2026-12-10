@@ -26,3 +26,6 @@ recordings/
 
 # 系统文件
 .DS_Store
+
+# 只跟某一台开发机有关的说明（CLAUDE.md 引用它）
+CLAUDE.local.md
